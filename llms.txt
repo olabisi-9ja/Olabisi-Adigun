@@ -12,6 +12,7 @@ Contact: abeladigun11@gmail.com or https://olabisiadigun.xyz/contact/
 - [Sentry](https://olabisiadigun.xyz/works/sentry/): An AI-powered community safety platform that uses Gemma 4 to analyze incident reports, generate actionable insights, and improve emergency r
 - [S.A.F.E.](https://olabisiadigun.xyz/works/safe/): Smart Alert and Field Emergency: a campus-wide safety platform for KWASU, with AI triage, real-time dispatch, and offline mesh networking.
 - [AiPal](https://olabisiadigun.xyz/works/aipal/): Website design for AiPal Assist, an AI assistant. Calm, device-first, and live on its own domain.
+- [Emily Ville Estate](https://olabisiadigun.xyz/works/emilyville/): Design and build of the Emily Ville Estate website, a seven-hectare gated estate in Lokogoma, Abuja: six house types, prices up front, and a site visit one tap away.
 - [Crypto with Shola](https://olabisiadigun.xyz/works/crypto-with-shola/): A redesign of Crypto with Shola’s website, rebuilt around what a first-time visitor needs to know: what she teaches, who it’s for, and where
 - [Bloom](https://olabisiadigun.xyz/works/bloom/): Care that keeps up with you. Calm and legible. AAA contrast on body text, an 18px base, 48px touch targets, and colour that never carries me
 - [Vera](https://olabisiadigun.xyz/works/vera/): Made from things you can name. Warm and tactile. A palette taken from clay, sand and moss, a high-contrast serif given room to breathe, and 

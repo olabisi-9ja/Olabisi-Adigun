@@ -964,3 +964,5 @@ html[data-theme="dark"] .cv-points li::before { background: var(--yellow); }
 @media screen and (max-width: 560px) { .cv-work li { grid-template-columns: 1fr; } .cv-work a { grid-row: auto; } }
 @media print { .cv-work li { grid-template-columns: 30mm minmax(0, 1fr); padding: 6px 0; } .cv-work a { font-size: 11px; } .cv-work em { font-size: 8px; } }
 @media print { .cv-side .cv-sec, .cv-work li { break-inside: avoid; } .cv-sec h3 { break-after: avoid; } }
+.wgrid .card.full { grid-column: 1 / -1; }
+.wgrid .card.full .card-media { aspect-ratio: 16 / 9; }
