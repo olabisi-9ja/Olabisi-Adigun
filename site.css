@@ -311,7 +311,7 @@ html:has(.lb.open) { overflow: hidden; }
 }
 
 /* ── Home: first screen ───────────────────── */
-.hero-home { --hf: min(17.36vw, 30svh, 300px); min-height: max(100svh, 700px); justify-content: flex-start; padding: 0; }
+.hero-home { --hf: min(16vw, 30svh, 300px); min-height: max(100svh, 700px); justify-content: flex-start; padding: 0; }
 .hero-home > .wrap { position: relative; display: flex; flex: 1; flex-direction: column; max-width: 1712px; padding-top: clamp(96px, 9.4vw, 140px); }
 .hero-big { position: relative; display: grid; grid-template-columns: 1fr auto; margin: 0; font-family: var(--display); font-weight: 800; text-transform: uppercase; font-size: var(--hf); line-height: .832; letter-spacing: -.012em; white-space: nowrap; }
 .hero-big .row { display: contents; }
@@ -506,11 +506,16 @@ html[data-theme="dark"] .qa .unsure { background: #232326; }
 }
 @media (prefers-reduced-motion: reduce) { .mq { min-width: 0; grid-template-columns: minmax(0, 1fr); } .mq-track, .mq-track li, .mq-item, .mq-item img { flex: none; max-width: none; } }
 /* Short laptop windows: keep the intro and buttons inside the first screen. */
-@media (min-width: 861px) and (max-height: 640px) {
-  .hero-home { --hf: min(16vw, 25svh, 300px); min-height: 100svh; }
+@media (min-width: 861px) and (max-height: 800px) {
+  .hero-home { --hf: min(16vw, max(72px, (100svh - 310px) * .6), 300px); min-height: 100svh; }
   .hero-home > .wrap { padding-top: 82px; }
-  .hero-low { padding: 20px 0 22px; }
+  .hero-low { padding: 20px 0 24px; }
   .hero-low .lede { margin-bottom: 18px; font-size: 18px; }
+  .hero-low .hero-actions { margin-bottom: 20px; }
+}
+@media (min-width: 861px) and (max-height: 700px) {
+  .hero-home { --hf: min(16vw, max(72px, (100svh - 240px) * .6), 300px); }
+  .hero-low { padding-bottom: 22px; }
   .hero-low .hero-actions { margin-bottom: 0; }
   .hero-social { display: none; }
 }

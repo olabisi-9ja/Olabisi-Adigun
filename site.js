@@ -514,9 +514,12 @@
         top = b0.bottom - s0.top + fs * 0.3;
       } else {
         top = b0.top - s0.top - fs * 0.02;
-        th = Math.min(fs * 2.84, (Math.min(hero.clientHeight, window.innerHeight * 1.05) - top) * 0.97);
+        // centred between the two words and sized to fill the space, with a little air each side
+        var word = document.createRange(); word.selectNodeContents($('.r1 .w > span', big));
+        var from = word.getBoundingClientRect().right, gap = i0.left - from;
+        th = Math.min(gap * 0.86 * RATIO, (Math.min(hero.clientHeight, window.innerHeight * 1.05) - top) * 0.97);
         tw = th / RATIO;
-        ax = i0.left - s0.left - fs * 0.585;
+        ax = from + gap / 2 - s0.left;
       }
       return { W: W, H: hero.clientHeight, fs: fs, tw: tw, th: th, ax: ax, ay: -320, top: top, room: th + fs * 0.3 + 26, len: top + 320, d: th * 0.47 };
     };
