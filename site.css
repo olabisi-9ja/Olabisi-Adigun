@@ -516,6 +516,9 @@ html[data-theme="dark"] .qa .unsure { background: #232326; }
 }
 .cv .cv-work em a { font: inherit; letter-spacing: inherit; color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 .cv .cv-work em a:hover { color: var(--cv-fg); }
+.ask-log > * { flex: none; }
+@media print { .cv .cv-work li { padding: 2px 0; } }
+@media (max-height: 640px) { .ask .ask-qs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: 12px clamp(20px, 2.8vw, 40px); } .ask .ask-qs > * { flex: none; } }
 
 /* ── Section heads ────────────────────────── */
 .head-row { display: flex; justify-content: space-between; gap: 24px; align-items: baseline; margin-bottom: clamp(36px, 5vw, 64px); }
