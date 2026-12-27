@@ -17,6 +17,17 @@ Contact: abeladigun11@gmail.com or https://olabisiadigun.xyz/contact/
 - [Bloom](https://olabisiadigun.xyz/works/bloom/): Care that keeps up with you. Calm and legible. AAA contrast on body text, an 18px base, 48px touch targets, and colour that never carries me
 - [Vera](https://olabisiadigun.xyz/works/vera/): Made from things you can name. Warm and tactile. A palette taken from clay, sand and moss, a high-contrast serif given room to breathe, and 
 - [Luminary](https://olabisiadigun.xyz/works/luminary/): Every number, one keystroke away. A precision instrument. Neutral graphite so the data is the only thing with colour, tabular figures throug
+- [Comuta](https://greenestudios.org/work/comuta): Book your seat, not a whole car. Brand · Mobile app · Website.
+- [TA](https://greenestudios.org/work/ta): Sweatpants and shorts, cut wide. E-commerce website.
+- [Phay Shot It](https://greenestudios.org/work/phay): A photographer’s site where every picture gets the whole screen. Website.
+- [Adetayo Studios](https://greenestudios.org/work/adetayo): An artist’s studio, hung like an exhibition. Website.
+- [Couchlight](https://greenestudios.org/work/couchlight): Different rooms. Same film. Product · Browser extension · Website.
+- [Tee-Dan](https://greenestudios.org/work/teedan): Solar and backup power, by day and by night. Website.
+- [Haulta](https://greenestudios.org/work/haulta): Big loads, light work. Website · Concept.
+- [Red Whale](https://greenestudios.org/work/redwhale): Gifts worth unwrapping. Hero section redesign · Concept.
+- [Greene Studios](https://greenestudios.org/): Our own identity: the runner, the type and the posts. Brand identity · Website.
+- [Asaph](https://greenestudios.org/work/asaph): A solar brand that stays on when the grid goes. Brand identity · Signage.
+- [Roar](https://greenestudios.org/work/roar): Every fan is another angle. App design · Concept.
 - [What My Playlist Taught Me About Building](https://olabisiadigun.xyz/blog/what-my-playlist-taught-me/): Harry Styles, Lola Young, sombr, Gorillaz and Drake on repeat, and what each of them has taught me about designing and building products.
 - [Why I Built MeshLearn](https://olabisiadigun.xyz/blog/why-i-built-meshlearn/): The story behind MeshLearn why I decided to solve the offline education problem in Nigerian universities using BLE mesh networking.
 - [Building Greene Studios](https://olabisiadigun.xyz/blog/building-greene-studios/): Why I started a design agency at 20, what I got wrong about running a creative business, and what Greene Studios is really about.
@@ -25,6 +36,7 @@ Contact: abeladigun11@gmail.com or https://olabisiadigun.xyz/contact/
 - [Writing](https://olabisiadigun.xyz/blog/): All notes and essays.
 - [Home](https://olabisiadigun.xyz/): Designs it. Builds it. Selected work, how I decide, and FAQ.
 - [About](https://olabisiadigun.xyz/about/): How I work, capabilities, stack, journey and what I’m building now.
+- [Meet the team](https://olabisiadigun.xyz/team/): Eight alter egos, one Olabisi Adigun: strategist, creative director, brand, product and motion designer, frontend, backend and AI engineer.
 - [Work](https://olabisiadigun.xyz/works/): All projects, filterable, plus the brand identity gallery.
 - [Start a project](https://olabisiadigun.xyz/contact/): Six quick questions. Answers go straight to my inbox.
 - [Privacy policy](https://olabisiadigun.xyz/privacy/): What this site collects, and what it doesn’t.
