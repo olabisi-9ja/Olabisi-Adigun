@@ -505,6 +505,7 @@ html[data-theme="dark"] .qa .unsure { background: #232326; }
   body:has(.hero-home) .nav .menu-btn { margin-left: auto; }
   body:has(.hero-home) .nav .brand small, body:has(.hero-home) .nav .brand span span { display: none; }
 }
+@media (prefers-reduced-motion: reduce) { .mq { min-width: 0; grid-template-columns: minmax(0, 1fr); } .mq-track, .mq-track li, .mq-item, .mq-item img { flex: none; max-width: none; } }
 
 /* ── Section heads ────────────────────────── */
 .head-row { display: flex; justify-content: space-between; gap: 24px; align-items: baseline; margin-bottom: clamp(36px, 5vw, 64px); }
